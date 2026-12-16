@@ -2,4 +2,5 @@
 .venv-wsl/
 .venv/
 __pycache__/
-data/*.csv
+data/raw/kaggle/
+data/raw/tri_supplied/

@@ -1,0 +1,169 @@
+year,centre,month,green_leaf_kg,price_rs_per_kg,income_rs,plucking_area_ha,green_leaf_kg_per_ha,pdf_page,source_report,area_note
+2017,Passara,1,1806.0,80.0,144480.0,3.8,475.3,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,2,2602.0,80.36,209096.72,3.8,684.7,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,3,3841.0,86.55,332438.55,3.8,1010.8,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,4,4676.0,88.78,415135.28,3.8,1230.5,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,5,4516.0,84.52,381692.32,3.8,1188.4,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,6,3215.0,80.94,260222.1,3.8,846.1,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,7,4005.0,78.11,312830.55,3.8,1053.9,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,8,3833.0,74.61,285980.13,3.8,1008.7,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,9,3771.0,80.05,301868.55,3.8,992.4,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,10,3016.0,80.19,241853.04,3.8,793.7,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,11,2840.0,74.76,212318.4,3.8,747.4,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Passara,12,1895.0,77.71,147260.0,3.8,498.7,236,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),1,2961.0,93.5,276853.5,5.31,557.6,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),2,2067.0,94.04,194384.81,5.31,389.3,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),3,2311.5,100.0,231150.0,5.31,435.3,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),4,2515.0,104.0,261560.0,5.31,473.6,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),5,2502.5,107.0,267767.5,5.31,471.3,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),6,4109.0,104.0,427336.0,5.31,773.8,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),7,3289.5,104.0,342108.0,5.31,619.5,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),8,4461.5,105.0,468457.5,5.31,840.2,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),9,3694.5,107.0,395311.5,5.31,695.8,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),10,3969.0,108.0,428652.0,5.31,747.5,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),11,4680.0,104.0,486720.0,5.31,881.4,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2017,Kottawa (Galle),12,4091.5,103.0,421424.5,5.31,770.5,241,TRISL_AnnualReport_2017_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Hantane (Kandy),1,1106.0,87.02,96246.02,7.5,147.5,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),2,1147.0,86.26,98940.22,7.5,152.9,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),3,1273.0,86.45,110050.85,7.5,169.7,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),4,1074.0,85.0,91290.0,7.5,143.2,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),5,3139.0,80.12,251496.68,7.5,418.5,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),6,1897.0,71.86,136318.42,7.5,252.9,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),7,1783.0,70.0,124810.0,7.5,237.7,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),8,982.0,70.0,68740.0,7.5,130.9,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),9,2116.0,70.0,148120.0,7.5,282.1,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),10,1965.0,80.07,157337.55,7.5,262.0,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),11,1220.0,77.03,93976.6,7.5,162.7,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Hantane (Kandy),12,1330.0,69.0,91770.0,7.5,177.3,211,TRI_AR_2018_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2018,Passara,1,1732.0,78.87,136602.84,3.8,455.8,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,2,2148.0,82.4,176995.2,3.8,565.3,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,3,3390.0,82.06,278183.4,3.8,892.1,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,4,3092.0,83.16,257130.72,3.8,813.7,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,5,3409.0,74.5,253970.5,3.8,897.1,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,6,2897.0,66.47,192563.59,3.8,762.4,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,7,2539.0,68.03,172728.17,3.8,668.2,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,8,2471.0,64.78,160071.38,3.8,650.3,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,9,1828.0,79.05,144503.4,3.8,481.1,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,10,2784.0,59.94,166872.96,3.8,732.6,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,11,2925.0,81.57,238592.25,3.8,769.7,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Passara,12,1265.0,75.68,95735.2,3.8,332.9,216,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),1,3148.5,105.0,330592.5,5.48,574.5,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),2,1661.5,102.0,169473.0,5.48,303.2,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),3,3469.0,101.0,350369.0,5.48,633.0,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),4,2720.0,102.0,277440.0,5.48,496.4,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),5,5646.5,101.0,570296.5,5.48,1030.4,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),6,4308.0,95.0,409260.0,5.48,786.1,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),7,5447.0,90.75,494315.25,5.48,994.0,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),8,4470.0,87.0,388890.0,5.48,815.7,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),9,2178.0,88.0,191664.0,5.48,397.4,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),10,3734.5,94.0,351043.0,5.48,681.5,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),11,4303.0,98.25,422769.75,5.48,785.2,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2018,Kottawa (Galle),12,4401.5,101.0,444551.5,5.48,803.2,222,TRI_AR_2018_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Hantane (Kandy),1,1123.0,74.0,83102.0,7.0,160.4,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),2,1147.0,74.17,85072.99,7.0,163.9,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),3,1500.0,75.0,112500.0,7.0,214.3,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),4,1974.0,76.0,150024.0,7.0,282.0,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),5,2312.0,67.48,156013.76,7.0,330.3,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),6,2105.0,63.13,132888.65,7.0,300.7,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),7,1370.0,61.03,83611.1,7.0,195.7,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),8,1561.0,63.25,98733.25,7.0,223.0,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),9,1607.0,62.19,99939.33,7.0,229.6,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),10,1421.0,64.89,92208.69,7.0,203.0,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),11,1223.0,66.04,80766.92,7.0,174.7,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Hantane (Kandy),12,959.0,70.0,67130.0,7.0,137.0,240,TRISL_AnnualReport_2019_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2019,Passara,1,1649.0,70.99,117062.51,3.8,433.9,244,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,2,1562.0,72.1,112620.2,3.8,411.1,244,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,3,2304.0,74.38,171371.52,3.8,606.3,244,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,4,2246.0,74.89,168202.94,3.8,591.1,244,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,5,2819.0,66.99,188844.81,3.8,741.8,244,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,6,3001.0,58.68,176098.68,3.8,789.7,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,7,3520.0,61.7,217184.0,3.8,926.3,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,8,2486.0,55.11,137003.46,3.8,654.2,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,9,2589.0,55.16,142809.24,3.8,681.3,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,10,2746.0,56.73,155780.58,3.8,722.6,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,11,3502.0,72.24,252984.48,3.8,921.6,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Passara,12,2051.0,70.0,143570.0,3.8,539.7,245,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),1,3889.5,98.0,381171.0,4.57,851.1,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),2,3197.5,95.0,303762.5,4.57,699.7,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),3,2643.5,100.0,264350.0,4.57,578.4,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),4,2177.0,100.0,217700.0,4.57,476.4,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),5,3864.0,89.25,344862.0,4.57,845.5,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),6,2666.5,86.01,229345.67,4.57,583.5,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),7,3650.0,91.0,332150.0,4.57,798.7,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),8,5366.5,88.5,474935.25,4.57,1174.3,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),9,3074.5,87.0,267481.5,4.57,672.8,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),10,4334.0,91.0,394394.0,4.57,948.4,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),11,3386.5,98.0,331877.0,4.57,741.0,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2019,Kottawa (Galle),12,2838.0,102.0,289476.0,4.57,621.0,249,TRISL_AnnualReport_2019_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Hantane (Kandy),1,1180.0,74.62,88051.6,7.0,168.6,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),2,1372.0,75.42,103476.24,7.0,196.0,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),3,649.0,74.9,48610.1,7.0,92.7,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),4,1778.0,74.94,133243.32,7.0,254.0,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),5,2905.0,85.35,247941.75,7.0,415.0,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),6,2484.0,80.34,199564.56,7.0,354.9,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),7,2365.0,77.31,182838.15,7.0,337.9,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),8,1238.0,80.0,99040.0,7.0,176.9,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),9,1652.0,80.33,132705.16,7.0,236.0,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),10,1343.0,73.39,98562.77,7.0,191.9,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),11,1768.0,84.0,148512.0,7.0,252.6,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Hantane (Kandy),12,1294.0,84.0,108696.0,7.0,184.9,236,TRISL_AnnualReport_2020_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2020,Passara,1,2602.0,60.93,158539.86,3.8,684.7,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,2,2967.0,72.47,215018.49,3.8,780.8,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,3,3242.0,71.97,233326.74,3.8,853.2,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,4,2901.0,91.38,265093.38,3.8,763.4,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,5,4648.0,83.68,388944.64,3.8,1223.2,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,6,3683.0,70.31,258951.73,3.8,969.2,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,7,3622.0,71.59,259298.98,3.8,953.2,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,8,2393.0,75.67,181078.31,3.8,629.7,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,9,2145.0,75.34,161604.3,3.8,564.5,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,10,2325.0,78.15,181698.75,3.8,611.8,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,11,1813.0,79.07,143353.91,3.8,477.1,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2020,Passara,12,2316.0,75.7,175321.2,3.8,609.5,239,TRISL_AnnualReport_2020_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Hantane (Kandy),1,1209.0,84.0,101556.0,7.0,172.7,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),2,1126.0,84.0,94584.0,7.0,160.9,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),3,1204.0,86.03,103580.12,7.0,172.0,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),4,1731.0,77.0,133287.0,7.0,247.3,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),5,2001.0,77.0,154077.0,7.0,285.9,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),6,1768.0,70.0,123760.0,7.0,252.6,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),7,1277.0,70.0,89390.0,7.0,182.4,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),8,1132.0,70.0,79240.0,7.0,161.7,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),9,1108.0,68.0,75344.0,7.0,158.3,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),10,1205.0,72.0,86760.0,7.0,172.1,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),11,740.0,74.28,54967.2,7.0,105.7,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Hantane (Kandy),12,724.0,74.0,53576.0,7.0,103.4,235,TRISL_AnnualReport_2021_English.pdf,area = seedling + mature VP tea from land-use table (not stated as plucking area)
+2021,Passara,1,1761.0,78.67,138537.87,3.8,463.4,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,2,1699.0,79.37,134849.63,3.8,447.1,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,3,3409.0,81.92,279265.28,3.8,897.1,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,4,3963.0,81.17,321676.71,3.8,1042.9,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,5,3346.0,77.41,259013.86,3.8,880.5,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,6,3177.0,68.2,216671.4,3.8,836.1,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,7,2115.0,68.35,144560.25,3.8,556.6,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,8,2267.0,66.18,150030.06,3.8,596.6,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,9,1904.0,64.14,122122.56,3.8,501.1,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,10,1738.0,67.2,116793.6,3.8,457.4,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,11,2091.0,72.9,152433.9,3.8,550.3,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Passara,12,1463.0,80.93,118400.59,3.8,385.0,240,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),1,2547.5,108.0,275130.0,2.73,933.2,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),2,1708.5,108.0,184518.0,2.73,625.8,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),3,2218.0,110.0,243980.0,2.73,812.5,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),4,1419.0,102.29,145150.93,2.73,519.8,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),5,1818.0,102.0,185436.0,2.73,665.9,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),6,1669.0,102.0,170238.0,2.73,611.4,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),7,1871.5,100.6,188272.9,2.73,685.5,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),8,1628.5,104.0,169364.0,2.73,596.5,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),9,2031.0,103.0,209193.0,2.73,744.0,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),10,2113.0,102.0,215526.0,2.73,774.0,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),11,2010.0,107.0,215070.0,2.73,736.3,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Kottawa (Galle),12,1780.0,102.0,181560.0,2.73,652.0,245,TRISL_AnnualReport_2021_English.pdf,"""Mature tea in plucking"" from centre land-use table"
+2021,Deniyaya,1,318.0,113.0,35934.0,0.12,2650.0,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,2,288.0,114.0,32832.0,0.12,2400.0,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,3,390.0,116.7,45513.0,0.12,3250.0,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,4,337.0,112.0,37744.0,0.12,2808.3,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,5,549.0,112.87,61965.63,0.12,4575.0,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,6,364.0,111.35,40531.4,0.12,3033.3,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,7,441.0,119.35,52633.35,0.12,3675.0,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,8,412.0,119.21,49114.52,0.12,3433.3,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,9,476.0,116.24,55330.24,0.12,3966.7,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,10,455.0,118.33,53840.15,0.12,3791.7,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,11,566.0,116.38,65871.08,0.12,4716.7,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
+2021,Deniyaya,12,424.0,124.22,52669.28,0.12,3533.3,250,TRISL_AnnualReport_2021_English.pdf,0.12 ha mature tea gives implausible yield/ha; harvest likely includes mother-bush/other fields
