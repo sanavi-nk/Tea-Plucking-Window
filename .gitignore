@@ -1,0 +1,5 @@
+.pytest_cache/
+.venv-wsl/
+.venv/
+__pycache__/
+data/*.csv
