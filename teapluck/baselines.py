@@ -156,6 +156,7 @@ def make_regularised_baselines() -> list:
 
     Hyperparameters are a small fixed grid. Choose among them on VALIDATION
     results only; report TEST for the chosen setting.
+    Shrinks toward the global mean (centre indicator is penalised); see make_residual_baselines for the fair variant.
     """
     return [
         SklearnBaseline("ridge_a10", Ridge(alpha=10.0), scale=True),
