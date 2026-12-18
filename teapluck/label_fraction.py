@@ -13,7 +13,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from teapluck.baselines import TARGET, make_baselines, score
+from teapluck.baselines import TARGET, make_baselines, score, make_regularised_baselines
 from teapluck.loaders import PROJECT_ROOT, load_merged
 from teapluck.splits import Split, split_by_year
 
@@ -45,7 +45,8 @@ def evaluation_parts(split: Split) -> dict:
     return {"val": split.val, "test": test}
 
 
-def run_label_fraction(split, fractions=FRACTIONS, seeds=range(N_SEEDS)) -> pd.DataFrame:
+def run_label_fraction(split, fractions=FRACTIONS, seeds=range(N_SEEDS), model_factory=make_baselines
+) -> pd.DataFrame:
     train = split.train.dropna(subset=[TARGET])
     parts = evaluation_parts(split)
     rows = []
@@ -53,7 +54,7 @@ def run_label_fraction(split, fractions=FRACTIONS, seeds=range(N_SEEDS)) -> pd.D
         run_seeds = (0,) if fraction == 1.0 else tuple(seeds)   # 100% is deterministic
         for seed in run_seeds:
             subset = subsample_labels(train, fraction, seed)
-            for model in make_baselines():
+            for model in model_factory():
                 model.fit(subset)
                 for label, part in parts.items():
                     part = part.dropna(subset=[TARGET])
@@ -90,11 +91,17 @@ def summarise(runs: pd.DataFrame) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    runs = run_label_fraction(split_by_year(load_merged()))
+    import sys
+
+    regularised = "--regularised" in sys.argv
+    factory = make_regularised_baselines if regularised else make_baselines
+    suffix = "_regularised" if regularised else ""
+
+    runs = run_label_fraction(split_by_year(load_merged()), model_factory=factory)
     summary = summarise(runs)
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-    runs.to_csv(RESULTS_DIR / "label_fraction_split_a_runs.csv", index=False)
-    summary.to_csv(RESULTS_DIR / "label_fraction_split_a_summary.csv", index=False)
+    runs.to_csv(RESULTS_DIR / f"label_fraction_split_a{suffix}_runs.csv", index=False)
+    summary.to_csv(RESULTS_DIR / f"label_fraction_split_a{suffix}_summary.csv", index=False)
     for subset in ("val", "test"):
         table = summary[summary["subset"] == subset].pivot(
             index="fraction", columns="model", values="mae_mean"

@@ -151,6 +151,26 @@ def evaluate_baselines(split: Split, models=None) -> pd.DataFrame:
             )
     return pd.DataFrame(rows)
 
+def make_regularised_baselines() -> list:
+    """Stronger-regularised weather models, for a fair low-label comparison.
+
+    Hyperparameters are a small fixed grid. Choose among them on VALIDATION
+    results only; report TEST for the chosen setting.
+    """
+    return [
+        SklearnBaseline("ridge_a10", Ridge(alpha=10.0), scale=True),
+        SklearnBaseline("ridge_a100", Ridge(alpha=100.0), scale=True),
+        SklearnBaseline("ridge_a1000", Ridge(alpha=1000.0), scale=True),
+        SklearnBaseline(
+            "random_forest_leaf5",
+            RandomForestRegressor(
+                n_estimators=300, min_samples_leaf=5, max_features=0.5,
+                random_state=0, n_jobs=-1,
+            ),
+            scale=False,
+        ),
+    ]
+
 
 if __name__ == "__main__":
     results = evaluate_baselines(split_by_year(load_merged()))
