@@ -172,6 +172,51 @@ def make_regularised_baselines() -> list:
         ),
     ]
 
+class CentreResidual:
+    """Predict the deviation from the centre's mean training yield.
+
+    The centre mean is added back at prediction time, so regularisation shrinks
+    toward the centre mean (a strong baseline) rather than the global mean.
+    Unseen centres fall back to the global training mean.
+    """
+
+    def __init__(self, name: str, inner):
+        self.name = name
+        self.inner = inner
+
+    def fit(self, df: pd.DataFrame):
+        self.by_centre_ = df.groupby("centre")[TARGET].mean().to_dict()
+        self.global_ = float(df[TARGET].mean())
+        residual = df.copy()
+        residual[TARGET] = df[TARGET] - df["centre"].map(self.by_centre_)
+        self.inner.fit(residual)
+        return self
+
+    def predict(self, df: pd.DataFrame) -> np.ndarray:
+        base = np.array([self.by_centre_.get(c, self.global_) for c in df["centre"]])
+        return base + self.inner.predict(df)
+
+
+def make_residual_baselines() -> list:
+    """Weather models on centre-demeaned yield. Pick among them on VALIDATION only."""
+    ridge = lambda alpha: SklearnBaseline(f"ridge_a{alpha}", Ridge(alpha=alpha), scale=True)
+    return [
+        CentreResidual("resid_ridge_a1", ridge(1.0)),
+        CentreResidual("resid_ridge_a10", ridge(10.0)),
+        CentreResidual("resid_ridge_a100", ridge(100.0)),
+        CentreResidual("resid_ridge_a1000", ridge(1000.0)),
+        CentreResidual(
+            "resid_rf_leaf3",
+            SklearnBaseline(
+                "rf",
+                RandomForestRegressor(
+                    n_estimators=300, min_samples_leaf=3, max_features=0.5,
+                    random_state=0, n_jobs=-1,
+                ),
+                scale=False,
+            ),
+        ),
+    ]
 
 if __name__ == "__main__":
     results = evaluate_baselines(split_by_year(load_merged()))

@@ -13,7 +13,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from teapluck.baselines import TARGET, make_baselines, score, make_regularised_baselines
+from teapluck.baselines import TARGET, make_baselines, make_regularised_baselines, make_residual_baselines, score
 from teapluck.loaders import PROJECT_ROOT, load_merged
 from teapluck.splits import Split, split_by_year
 
@@ -89,13 +89,17 @@ def summarise(runs: pd.DataFrame) -> pd.DataFrame:
     ]
     return summary
 
-
 if __name__ == "__main__":
     import sys
 
-    regularised = "--regularised" in sys.argv
-    factory = make_regularised_baselines if regularised else make_baselines
-    suffix = "_regularised" if regularised else ""
+    options = {
+        "--regularised": (make_regularised_baselines, "_regularised"),
+        "--residual": (make_residual_baselines, "_residual"),
+    }
+    factory, suffix = make_baselines, ""
+    for flag, (maker, tag) in options.items():
+        if flag in sys.argv:
+            factory, suffix = maker, tag
 
     runs = run_label_fraction(split_by_year(load_merged()), model_factory=factory)
     summary = summarise(runs)
