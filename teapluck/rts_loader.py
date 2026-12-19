@@ -81,5 +81,5 @@ def calendar_frame(daily: pd.DataFrame) -> pd.DataFrame:
     full = pd.date_range(daily["date"].min(), daily["date"].max(), freq="D")
     out = daily.set_index("date").reindex(full).rename_axis("date").reset_index()
     out["observed"] = out["net_kg"].notna()
-    out["is_sunday"] = out["date"].dt.dayofweek == 6
+    out["is_sunday"] = out["date"].dt.day_of_week == 6
     return out
